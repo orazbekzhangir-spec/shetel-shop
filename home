@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shetel – Streetwear Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-page">
+<header class="navbar">
+  <div class="logo">Shetel</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart (<span class="cart-count">0</span>)</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Shetel Streetwear</h1>
+    <p>Minimalist clothing for students who hustle and travel the world.</p>
+    <a class="btn" href="products.html">Shop now</a>
+  </section>
+
+  <section class="features">
+    <h2>Why Shetel?</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Comfort</h3>
+        <p>Soft fabrics, perfect for campus, gym and travel.</p>
+      </div>
+      <div class="card">
+        <h3>Style</h3>
+        <p>Clean minimal design that works with any outfit.</p>
+      </div>
+      <div class="card">
+        <h3>Worldwide</h3>
+        <p>We ship internationally, including China and Kazakhstan.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2025 Shetel. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
